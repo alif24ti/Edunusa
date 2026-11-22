@@ -46,6 +46,11 @@
             android:name=".tutorial.TutorialEduNusaActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".catatan.CatatanFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
         <meta-data
             android:name="preloaded_fonts"
             android:resource="@array/preloaded_fonts" />

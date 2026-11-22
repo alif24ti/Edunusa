@@ -13,6 +13,10 @@
         android:icon="@drawable/ic_chart"
         android:title="@string/nav_progres" />
     <item
+        android:id="@+id/catatan"
+        android:icon="@drawable/ic_notes"
+        android:title="Catatan" />
+    <item
         android:id="@+id/profil"
         android:icon="@drawable/ic_person"
         android:title="@string/nav_profil" />
