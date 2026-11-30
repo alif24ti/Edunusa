@@ -8,6 +8,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
 import com.example.edunusa.databinding.ActivityBaseBinding
 import com.example.edunusa.catatan.CatatanFragment
+import com.example.edunusa.materi.MateriFragment
 import com.example.edunusa.home.HomeFragment
 import com.example.edunusa.kelas.KelasFragment
 import com.example.edunusa.progres.ProgresFragment
@@ -50,6 +51,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.catatan -> {
                     replaceFragment(CatatanFragment())
+                    true
+                }
+                R.id.materi -> {
+                    replaceFragment(MateriFragment())
                     true
                 }
                 R.id.profil -> {
